@@ -48,7 +48,7 @@ User data is stored in a `users.json` file and includes fields like name, userna
 
 ### Class Diagram
 
-![Class Diagram](./PracticalWork2/PracticalWork2/Files/class-diagram.png)
+![Class Diagram](./class-diagram.png)
 
 ---
 
