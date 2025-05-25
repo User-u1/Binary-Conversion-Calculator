@@ -1,0 +1,35 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PracticalWork2.Pages.RegisterPage"
+             Title="Register">
+
+    <ScrollView>
+    <VerticalStackLayout Padding="30" Spacing="15">
+
+        <Entry x:Name="NameEntry" Placeholder="Name" Keyboard="Default" />
+        <Entry x:Name="UsernameEntry" Placeholder="Username" Keyboard="Default" />
+        <Entry x:Name="EmailEntry" Placeholder="Email" Keyboard="Email" />
+
+        <Entry x:Name="PasswordEntry" Placeholder="Password" IsPassword="True" Keyboard="Default" />
+        <Entry x:Name="ConfirmPasswordEntry" Placeholder="Confirm Password" IsPassword="True" Keyboard="Default" />
+
+        <HorizontalStackLayout VerticalOptions="Center" Spacing="10">
+            <CheckBox x:Name="PolicyCheckBox" />
+            <Label>
+                <Label.FormattedText>
+                    <FormattedString>
+                        <Span Text="I agree to the " />
+                        <Span Text="Privacy Policy" TextColor="Blue" TextDecorations="Underline" />
+                    </FormattedString>
+                </Label.FormattedText>
+                <Label.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnPrivacyPolicyTapped" />
+                </Label.GestureRecognizers>
+            </Label>
+        </HorizontalStackLayout>
+
+        <Button Text="Register" BackgroundColor="Gray" TextColor="White" Clicked="OnRegisterClicked" />
+
+    </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

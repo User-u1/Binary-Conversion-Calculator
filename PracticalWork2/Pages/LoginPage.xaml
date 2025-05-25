@@ -1,0 +1,47 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PracticalWork2.Pages.LoginPage"
+             Title="Login">
+
+    <VerticalStackLayout Padding="30" Spacing="20">
+
+        <Label Text="OOP Conversor"
+               FontSize="32"
+               HorizontalOptions="Center" />
+
+        <Entry x:Name="UsernameEntry"
+               Placeholder="Enter your username"
+               Keyboard="Default" />
+
+        <Entry x:Name="PasswordEntry"
+               Placeholder="Enter your password"
+               IsPassword="True"
+               Keyboard="Default" />
+
+        <Label Text="Forgot Password?"
+               TextColor="Blue"
+               HorizontalOptions="Center">
+            <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="OnForgotPasswordTapped" />
+            </Label.GestureRecognizers>
+        </Label>
+
+        <Button Text="SIGN IN"
+                Clicked="OnLoginClicked"
+                BackgroundColor="Gray"
+                TextColor="White" />
+
+        <Label HorizontalOptions="Center">
+            <Label.FormattedText>
+                <FormattedString>
+                    <Span Text="Don't have an account? " />
+                    <Span Text="Register" TextColor="Blue">
+                        <Span.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnRegisterTapped" />
+                        </Span.GestureRecognizers>
+                    </Span>
+                </FormattedString>
+            </Label.FormattedText>
+        </Label>
+    </VerticalStackLayout>
+</ContentPage>

@@ -1,0 +1,79 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PracticalWork2.Pages.ConversorPage"
+             Title="UFV_Conversor">
+
+    <Grid RowSpacing="0" ColumnSpacing="0" Padding="0" BackgroundColor="#d3d3d3">
+
+        <Grid RowDefinitions="Auto" ColumnDefinitions="*,Auto,Auto,Auto" BackgroundColor="White" Padding="10">
+            <Label Text="UFV Conversor" FontAttributes="Bold" VerticalOptions="Center" />
+            <Label Text="Operations" Grid.Column="1" VerticalOptions="Center" HorizontalOptions="End" />
+            <Label Text="Logout" Grid.Column="2" VerticalOptions="Center" HorizontalOptions="End" />
+            <Label Text="Exit" Grid.Column="3" VerticalOptions="Center" HorizontalOptions="End" />
+        </Grid>
+
+        <StackLayout Grid.Row="1" BackgroundColor="#3e5a73" Padding="15">
+            <Label Text="OOP Conversor" FontSize="24" TextColor="White" HorizontalOptions="Center" FontAttributes="Bold"/>
+        </StackLayout>
+
+        <StackLayout Grid.Row="2" Padding="10" Spacing="10">
+
+            <Entry x:Name="InputEntry" HeightRequest="50" FontSize="18" BackgroundColor="#FF707070" />
+
+            <Grid ColumnSpacing="10" RowSpacing="10">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="2*" />
+                </Grid.ColumnDefinitions>
+
+                <Button Text="7" Grid.Row="0" Grid.Column="0" Clicked="OnButtonClicked"/>
+                <Button Text="8" Grid.Row="0" Grid.Column="1" Clicked="OnButtonClicked"/>
+                <Button Text="9" Grid.Row="0" Grid.Column="2" Clicked="OnButtonClicked"/>
+                <Button Text="DecimalToBinary" Grid.Row="0" Grid.Column="3" Clicked="OnButtonClicked"/>
+
+                <Button Text="4" Grid.Row="1" Grid.Column="0" Clicked="OnButtonClicked"/>
+                <Button Text="5" Grid.Row="1" Grid.Column="1" Clicked="OnButtonClicked"/>
+                <Button Text="6" Grid.Row="1" Grid.Column="2" Clicked="OnButtonClicked"/>
+                <Button Text="DecimalToTwoComplement" Grid.Row="1" Grid.Column="3" Clicked="OnButtonClicked"/>
+
+                <Button Text="1" Grid.Row="2" Grid.Column="0" Clicked="OnButtonClicked"/>
+                <Button Text="2" Grid.Row="2" Grid.Column="1" Clicked="OnButtonClicked"/>
+                <Button Text="3" Grid.Row="2" Grid.Column="2" Clicked="OnButtonClicked"/>
+                <Button Text="DecimalToOctal" Grid.Row="2" Grid.Column="3" Clicked="OnButtonClicked"/>
+
+                <Button Text="AC" Grid.Row="3" Grid.Column="0" Clicked="OnButtonClicked"/>
+                <Button Text="0" Grid.Row="3" Grid.Column="1" Clicked="OnButtonClicked"/>
+                <Button Text="-" Grid.Row="3" Grid.Column="2" Clicked="OnButtonClicked"/>
+                <Button Text="DecimalToHexadecimal" Grid.Row="3" Grid.Column="3" Clicked="OnButtonClicked"/>
+
+                <Button Text="A" Grid.Row="4" Grid.Column="0" Clicked="OnButtonClicked"/>
+                <Button Text="B" Grid.Row="4" Grid.Column="1" Clicked="OnButtonClicked"/>
+                <Button Text="C" Grid.Row="4" Grid.Column="2" Clicked="OnButtonClicked"/>
+                <Button Text="BinaryToDecimal" Grid.Row="4" Grid.Column="3" Clicked="OnButtonClicked"/>
+
+                <Button Text="D" Grid.Row="5" Grid.Column="0" Clicked="OnButtonClicked"/>
+                <Button Text="E" Grid.Row="5" Grid.Column="1" Clicked="OnButtonClicked"/>
+                <Button Text="F" Grid.Row="5" Grid.Column="2" Clicked="OnButtonClicked"/>
+                <VerticalStackLayout Grid.Row="5" Grid.Column="3" Spacing="5">
+                    <Button Text="TwoComplementToDecimal" Clicked="OnButtonClicked"/>
+                    <Button Text="OctalToDecimal" Clicked="OnButtonClicked"/>
+                    <Button Text="HexadecimalToDecimal" Clicked="OnButtonClicked"/>
+                </VerticalStackLayout>
+            </Grid>
+
+            <Label x:Name="ResultLabel" FontSize="20" TextColor="White" HorizontalOptions="Center"/>
+        </StackLayout>
+
+    </Grid>
+</ContentPage>
+
