@@ -23,7 +23,6 @@ namespace PracticalWork2.Operations
             if (!int.TryParse(input, out int number))
                 throw new FormatException("Input is not a valid decimal number.");
 
-            // Let's assume 8-bit two's complement for simplicity
             const int bitSize = 8;
             int max = (1 << (bitSize - 1)) - 1;
             int min = -(1 << (bitSize - 1));
