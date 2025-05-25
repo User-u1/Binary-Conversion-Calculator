@@ -6,6 +6,6 @@ public partial class App : Application
 	{
 		InitializeComponent();
 
-		MainPage = new NavigationPage(new Pages.LoginPage());
+		MainPage = new NavigationPage(new Pages.LoginPage()); // Set the main page to the LoginPage
 	}
 }

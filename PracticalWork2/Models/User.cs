@@ -2,6 +2,7 @@ using PracticalWork2.Models;
 
 namespace PracticalWork2.Models
 {
+    //Represents a user of the app
     public class User
     {
         public string Name { get; set; }

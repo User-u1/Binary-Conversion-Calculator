@@ -10,7 +10,7 @@ namespace PracticalWork2.Pages
         public ConversorPage(User user)
         {
             InitializeComponent();
-            _user = user;
+            _user = user; // Store the logged-in user for tracking operations
         }
 
         private void OnButtonClicked(object sender, EventArgs e)
@@ -19,15 +19,18 @@ namespace PracticalWork2.Pages
             {
                 var text = btn.Text;
 
+                // Allow only valid hexadecimal characters and operations
                 if ("0123456789ABCDEF-".Contains(text))
                 {
                     InputEntry.Text += text;
                 }
+                // Clear input and result 
                 else if (text == "AC")
                 {
                     InputEntry.Text = string.Empty;
                     ResultLabel.Text = string.Empty;
                 }
+                // Perform conversion based on the button text
                 else
                 {
                     PerformConversion(text);
@@ -35,6 +38,7 @@ namespace PracticalWork2.Pages
             }
         }
 
+        // Perform conversion based on the button text
         private void PerformConversion(string conversionType)
         {
             var input = InputEntry.Text?.Trim();
@@ -47,6 +51,7 @@ namespace PracticalWork2.Pages
 
             try
             {
+                // Select and perform the conversion
                 string result = conversionType switch
                 {
                     "BinaryToDecimal" => Converter.BinaryToDecimal(input),
@@ -62,16 +67,18 @@ namespace PracticalWork2.Pages
 
                 ResultLabel.Text = $"Result: {result}";
                 _user.OperationsCount++;
-                SaveUser(_user);
+                SaveUser(_user); // Save the updated user data
             }
             catch
             {
+                // Handle invalid input or conversion errors
                 DisplayAlert("Invalid Input", "Input is not valid for this conversion.", "OK");
                 InputEntry.Text = string.Empty;
                 ResultLabel.Text = string.Empty;
             }
         }
 
+        // Save the updated user data to the JSON file
         private void SaveUser(User updatedUser)
         {
             var users = LoadUsers();
@@ -83,6 +90,7 @@ namespace PracticalWork2.Pages
             }
         }
 
+        // Load users from the JSON file
         private List<User> LoadUsers()
         {
             if (File.Exists("users.json"))
