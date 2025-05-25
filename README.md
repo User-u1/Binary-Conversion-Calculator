@@ -46,6 +46,9 @@ User data is stored in a `users.json` file and includes fields like name, userna
 - Navigation is handled using `Navigation.PushAsync()` and `Navigation.PopAsync()` for a fluid user experience.
 - **Popup alerts** are used for invalid input or login errors.
 
+### Class Diagram
+
+![Class Diagram](./PracticalWork2/PracticalWork2/Files/class-diagram.png)
 
 ---
 
